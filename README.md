@@ -11,7 +11,7 @@ curl -fsSL https://raw.githubusercontent.com/cr8rcho/iomatrix-cli/main/install.s
 ## Requirements
 
 - macOS 15+
-- iomatrix macOS app **1.16.0 or later**, installed and launched at least once
+- iomatrix macOS app **1.24.0 or later**, installed and launched at least once
 - The CLI and the app must be on matching data versions. If the CLI says the app's data is older or newer, update whichever one it names — it changes nothing until they match.
 
 ## Usage
